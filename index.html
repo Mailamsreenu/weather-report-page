@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather App</title>
+
+    <!-- Connect CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="weather-container">
+
+        <h1>🌤️ Weather App</h1>
+
+        <p class="subtitle">
+            Check the current weather in any city
+        </p>
+
+        <!-- Search Section -->
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter city name..."
+                autocomplete="off"
+            >
+
+            <button id="searchBtn">
+                Search
+            </button>
+
+        </div>
+
+        <!-- Loading Message -->
+        <p id="loading" class="loading hidden">
+            Loading weather information...
+        </p>
+
+        <!-- Error Message -->
+        <p id="errorMessage" class="error hidden"></p>
+
+        <!-- Weather Information -->
+        <div id="weatherInfo" class="weather-info hidden">
+
+            <h2 id="cityName">City Name</h2>
+
+            <div id="weatherIcon" class="weather-icon">
+                ☀️
+            </div>
+
+            <h3 id="temperature">25°C</h3>
+
+            <p id="condition">Sunny</p>
+
+            <!-- Weather Details -->
+            <div class="weather-details">
+
+                <div class="detail-box">
+                    <span>💧</span>
+                    <p>Humidity</p>
+                    <h4 id="humidity">--%</h4>
+                </div>
+
+                <div class="detail-box">
+                    <span>💨</span>
+                    <p>Wind Speed</p>
+                    <h4 id="windSpeed">-- km/h</h4>
+                </div>
+
+            </div>
+
+        </div>
+
+        <footer>
+            Powered by Open-Meteo API
+        </footer>
+
+    </div>
+
+    <!-- Connect JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
